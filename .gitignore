@@ -416,3 +416,6 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Claude Code personal/local settings (not shared project policy)
+.claude/settings.local.json
